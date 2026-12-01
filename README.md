@@ -1,8 +1,7 @@
 <h1 align="center">Hubert Nshuti Ngendahayo</h1>
 
 <h3 align="center">
-  Computer Engineering student @ 
-  <a href="https://cst.ur.ac.rw/" target="_blank">UR-CST</a>
+  Software Engineer
 </h3>
 
 <p align="center">

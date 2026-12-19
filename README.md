@@ -1,7 +1,7 @@
 <h1 align="center">Hubert Nshuti Ngendahayo</h1>
 
 <h3 align="center">
-  Software Engineer
+  Computer Engineer
 </h3>
 
 <p align="center">

@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <em>Driven by building real, impactful solutions.</em>
+  <em>Driven by building real, impactful solutions</em>
 </p>
 
 ---

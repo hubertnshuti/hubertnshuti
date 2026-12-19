@@ -74,7 +74,6 @@
   <img src="https://img.shields.io/badge/Sensors-333333?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Actuators-333333?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Embedded_Security-333333?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embedded_DevOps-333333?style=for-the-badge" />
 </p>
 
 ### GitHub Stats
